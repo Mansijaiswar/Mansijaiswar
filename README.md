@@ -10,7 +10,7 @@ Hey, I'm Mansi! A UI/UX designer who loves turning creative ideas into simple, m
 - Learning more about product design and design systems.
 
 — my creative toolkit 🎨
-- Design: Figma, Adobe tools, Canva
+- Design: Figma, Framer, Adobe tools, Canva
 - Development: HTML, CSS, JavaScript
 - Other: Python, Git & GitHub
 
