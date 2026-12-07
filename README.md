@@ -1,16 +1,18 @@
-## Hi there 👋
+✦ A little about me!
 
-<!--
-**Mansijaiswar/Mansijaiswar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey, I'm Mansi! A UI/UX designer who loves turning creative ideas into simple, meaningful digital experiences.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+— Currently working on
+- Exploring creative UI/UX concepts.
+- Designing intuitive and user-friendly interfaces.
+- Experimenting with frontend development.
+- Learning more about product design and design systems.
+
+— my creative toolkit 🎨
+- Design: Figma, Adobe XD, Canva
+- Development: HTML, CSS, JavaScript
+- Other: Python, Git & GitHub
+
+— fun facts about me ✷
+- I notice bad UI everywhere I go. 👀
